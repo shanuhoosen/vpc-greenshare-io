@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#081a0f">
+<title>Page not found | Greenshare Energy | All the savings of solar, none of the panels</title>
+<link rel="icon" href="https://www.google.com/s2/favicons?domain=greenshare.io&sz=64">
+<meta name="claude:search" content="Website redesign preview for Greenshare Energy, a service that delivers renewable power to an existing meter with no installation. Visitors learn how it works, who it suits and how billing works, then sign up. Deep forest green with a bright lime accent.">
+<meta name="description" content="Greenshare delivers renewable energy to your existing meter through the current grid, at a lower rate. No installation. Charges are reconciled on your municipal bill.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { primary:{DEFAULT:'#9be15d',50:'#f4fce9',100:'#e5f8cd',200:'#ccf09f',300:'#b4e979',400:'#a5e56a',500:'#9be15d',600:'#7cc03d',700:'#5e942c',800:'#416620',900:'#253a12'}, forest:{DEFAULT:'#081a0f',900:'#050f09',800:'#081a0f',700:'#0f2a19',600:'#173b25'}, mint:'#eef6ec' },
+  fontFamily: { display: ['DM Sans','system-ui','sans-serif'], sans: ['DM Sans','system-ui','sans-serif'] }
+} } }
+</script>
+<style>
+  body { font-family:'DM Sans',system-ui,sans-serif; -webkit-font-smoothing:antialiased; overflow-x:clip; }
+  h1,h2,h3,h4,.font-display { font-family:'DM Sans',system-ui,sans-serif; letter-spacing:-.015em; }
+  @keyframes fadeUp { from { opacity:0; transform:translateY(40px) } to { opacity:1; transform:none } }
+  .fade-up { animation:fadeUp .9s cubic-bezier(.22,1,.36,1) both }
+  .d1 { animation-delay:.1s } .d2 { animation-delay:.25s } .d3 { animation-delay:.4s } .d4 { animation-delay:.55s }
+  .reveal { opacity:0; transform:translateY(32px); transition:opacity .9s cubic-bezier(.22,1,.36,1), transform .9s cubic-bezier(.22,1,.36,1) }
+  .reveal.in { opacity:1; transform:none }
+  .r2 { transition-delay:.1s } .r3 { transition-delay:.2s } .r4 { transition-delay:.3s }
+  .glass { background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.16); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px) }
+  .hero-bg { background-size:cover; background-position:center; background-attachment:fixed }
+  @media (max-width:768px) { .hero-bg { background-attachment:scroll } }
+  .lift { transition:transform .35s cubic-bezier(.22,1,.36,1), box-shadow .35s }
+  .lift:hover { transform:translateY(-6px); box-shadow:0 24px 48px -20px rgba(0,0,0,.25) }
+  .lift:hover .ico { transform:scale(1.08) rotate(-3deg) }
+  .ico { transition:transform .35s }
+  .btn { transition:transform .2s, box-shadow .2s, background-color .2s }
+  .btn:hover { transform:translateY(-2px) }
+  #nav { transition:background-color .3s, padding .3s, box-shadow .3s }
+  #nav.scrolled { box-shadow:0 8px 30px -12px rgba(0,0,0,.35); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px) }
+  .nav-link { position:relative; font-weight:500; font-size:.95rem; opacity:.88 }
+  .nav-link:hover { opacity:1 }
+  .nav-link::after { content:''; position:absolute; left:0; bottom:-6px; height:2px; width:0; background:currentColor; transition:width .3s }
+  .nav-link:hover::after { width:100% }
+  input,textarea,select { font-size:16px }
+  :focus-visible { outline:3px solid #9be15d; outline-offset:2px }
+  @media (prefers-reduced-motion:reduce) { *,*::before,*::after { animation:none!important; transition:none!important } .reveal { opacity:1; transform:none } }
+
+  .hero-bg { background-image:url('./assets/svc-renewables-a.jpg') }
+  .hero-ov { background:linear-gradient(180deg,rgba(8,26,15,.7) 0%,rgba(8,26,15,.88) 55%,#081a0f 100%) }
+  .flow { stroke-dasharray:6 8; animation:flow 1.2s linear infinite }
+  @keyframes flow { to { stroke-dashoffset:-28 } }
+  details summary::-webkit-details-marker { display:none }
+  details[open] .chev { transform:rotate(45deg) }
+
+
+  /* --- house rules --- */
+  .hero-bg,.parallax-band { background-attachment:scroll!important; background-size:cover; background-position:center; will-change:transform }
+  .hero-bg { top:-18%!important; bottom:-18%!important }
+  .parallax-band { top:-30%!important; bottom:-30%!important }
+  .hero-fade { height:110px; pointer-events:none; background:linear-gradient(to bottom,transparent,#081a0f) }
+  .scroll-cue { width:26px; height:42px; border:2px solid rgba(255,255,255,.6); border-radius:14px; display:flex; justify-content:center; padding-top:7px }
+  .scroll-cue span { width:4px; height:8px; border-radius:2px; background:#fff; animation:cue 1.8s infinite }
+  @keyframes cue { 0%{transform:translateY(0);opacity:1} 80%{transform:translateY(14px);opacity:0} 100%{opacity:0} }
+  .section-badge { display:inline-flex; align-items:center; gap:.5rem; background:color-mix(in srgb,#7cc03d 10%,#fff); color:color-mix(in srgb,#7cc03d 75%,#000); border:1px solid color-mix(in srgb,#7cc03d 28%,#fff); font-size:.75rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; padding:.42rem 1rem; border-radius:50px }
+  .text-white .section-badge, .on-dark .section-badge { background:color-mix(in srgb,#9be15d 14%,transparent); color:#9be15d; border-color:color-mix(in srgb,#9be15d 35%,transparent) }
+  .accent-divider { width:48px; height:3px; border-radius:4px; margin-top:1.25rem; background:linear-gradient(90deg,#7cc03d,#9be15d) }
+  .text-center .accent-divider { margin-inline:auto }
+  .btn-glow { box-shadow:0 4px 20px color-mix(in srgb,#7cc03d 40%,transparent) }
+  #to-top { position:fixed; right:24px; bottom:148px; z-index:999; width:44px; height:44px; border-radius:50%; background:#081a0f; color:#fff; display:grid; place-items:center; opacity:0; pointer-events:none; transform:translateY(12px); transition:opacity .3s, transform .3s; box-shadow:0 6px 20px rgba(0,0,0,.25) }
+  #to-top.show { opacity:1; pointer-events:auto; transform:none }
+  #wa-float { position:fixed; left:20px; bottom:20px; width:56px; height:56px; border-radius:50%; background:#25D366; color:#fff; display:grid; place-items:center; font-size:28px; z-index:998; box-shadow:0 4px 20px rgba(37,211,102,.45); transition:transform .25s }
+  #wa-float:hover { transform:translateY(-3px) scale(1.04) }
+  #chatbot-btn { position:fixed; bottom:20px; right:20px; width:60px; height:60px; border-radius:50%; display:grid; place-items:center; background:#081a0f; color:#fff; border:2px solid #7cc03d; font-size:24px; z-index:1000; box-shadow:0 4px 18px rgba(0,0,0,.3); transition:transform .3s }
+  #chatbot-btn:hover { transform:scale(1.08) }
+  #chatbot-label { position:fixed; bottom:90px; right:20px; background:#7cc03d; color:#081a0f; font-weight:700; font-size:13px; padding:8px 16px; border-radius:20px; cursor:pointer; z-index:1000; box-shadow:0 4px 14px rgba(0,0,0,.25) }
+  #chatbot-window { position:fixed; bottom:94px; right:12px; width:min(360px,calc(100vw - 24px)); max-height:min(500px,calc(100dvh - 130px)); background:#fff; border-radius:16px; box-shadow:0 10px 40px rgba(0,0,0,.2); z-index:1001; display:none; flex-direction:column; overflow:hidden; border:1px solid #e2e8f0; color:#334155; font-size:14px }
+  #chatbot-window.open { display:flex }
+  #chat-header { background:#081a0f; color:#fff; padding:14px 16px; display:flex; justify-content:space-between; align-items:center }
+  #chat-messages { flex:1; overflow-y:auto; padding:14px; min-height:160px }
+  .chat-msg { max-width:85%; padding:10px 14px; border-radius:14px; margin-bottom:8px; line-height:1.5 }
+  .chat-bot { background:#f1f5f9; border-bottom-left-radius:4px }
+  .chat-user { background:#7cc03d; color:#081a0f; margin-left:auto; border-bottom-right-radius:4px }
+  .chat-bot a { color:#416620; text-decoration:underline }
+  #chat-quick { border-top:1px solid #f1f5f9; padding:8px 12px; display:flex; flex-wrap:wrap; gap:6px }
+  .chat-chip { padding:6px 11px; border:1px solid #e2e8f0; border-radius:20px; font-size:12px; background:#fff }
+  .chat-chip:hover { background:#7cc03d; color:#081a0f; border-color:#7cc03d }
+  #chat-input-row { display:flex; border-top:1px solid #e2e8f0 }
+  #chat-input { flex:1; border:0; padding:12px 14px; outline:none; color:#0f172a }
+  #chat-send { background:#7cc03d; color:#081a0f; padding:0 18px }
+  body.chat-open #to-top, body.chat-open #chatbot-label { visibility:hidden }
+  .on-brand { color:#081a0f!important }
+  .hp { position:absolute!important; left:-9999px!important; width:1px; height:1px; overflow:hidden }
+
+  .dash-flow, .flow-dash { animation:dashmove 1.4s linear infinite }
+  .flow-dash { stroke-dasharray:6 8 }
+  @keyframes dashmove { to { stroke-dashoffset:-14 } }
+  .spin-slow { animation:spin 80s linear infinite } @keyframes spin { to { transform:rotate(360deg) } }
+  .pulse-ring { animation:pring 2.8s infinite }
+  @keyframes pring { 0%{box-shadow:0 0 0 0 rgba(255,255,255,.35)} 70%{box-shadow:0 0 0 18px rgba(255,255,255,0)} 100%{box-shadow:0 0 0 0 rgba(255,255,255,0)} }
+  .hex { clip-path:polygon(50% 0,93% 25%,93% 75%,50% 100%,7% 75%,7% 25%) }
+  @media (min-width:768px) { .flow-grid { grid-template-columns:var(--cols) } }
+  .flow-grid > div { color:inherit }
+</style>
+</head>
+<body class="bg-white text-forest-800">
+
+<header id="nav" class="fixed inset-x-0 top-0 z-50 py-5 text-white">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 flex items-center justify-between gap-6">
+    <a href="./#top" class="flex items-center gap-3 shrink-0" aria-label="Greenshare Energy home"><svg viewBox="0 0 40 40" class="w-10 h-10" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#9be15d"/><path d="M13 26c0-9 6-14 15-14-1 9-6 15-15 14zm0 0 8-8" stroke="#081a0f" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg><span class="font-display font-bold text-xl tracking-tight">greenshare</span></a>
+    <nav class="hidden lg:flex items-center gap-8"><a href="./#how" class="nav-link">How it works</a><a href="./#benefits" class="nav-link">Benefits</a><a href="./#billing" class="nav-link">Billing</a><a href="./#faq" class="nav-link">FAQ</a></nav>
+    <div class="flex items-center gap-3">
+      <a href="./#contact" class="btn hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full font-semibold text-sm bg-primary-500 hover:bg-primary-300 text-forest-900">Get started</a>
+      <button id="menuBtn" class="lg:hidden w-11 h-11 rounded-full grid place-items-center glass" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+  <div id="mobileMenu" class="lg:hidden hidden px-6 pb-6 pt-2 bg-forest-800/95 text-white"><a href="./#how" class="block py-3 text-lg border-b border-white/10">How it works</a><a href="./#benefits" class="block py-3 text-lg border-b border-white/10">Benefits</a><a href="./#billing" class="block py-3 text-lg border-b border-white/10">Billing</a><a href="./#faq" class="block py-3 text-lg border-b border-white/10">FAQ</a>
+    <a href="./#contact" class="mt-5 inline-flex px-6 py-3 rounded-full font-semibold bg-primary-500 hover:bg-primary-300 text-forest-900">Get started</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="relative min-h-[80svh] flex items-center bg-slate-900 text-white overflow-hidden">
+  <div class="relative max-w-3xl mx-auto px-5 pt-32 pb-20 text-center">
+    <p class="font-display text-8xl font-bold" style="color:#7cc03d">404</p>
+    <h1 class="mt-4 font-display text-4xl font-bold">This page has moved or doesn't exist</h1>
+    <p class="mt-4 text-white/70 text-lg">Head back to the home page to find what you're looking for.</p>
+    <a href="./" class="btn mt-8 inline-flex px-8 py-4 rounded-full bg-primary-500 hover:bg-primary-400 on-brand font-semibold">Back to home</a>
+  </div>
+</section></main>
+
+<footer class="bg-forest-900 text-white/60 py-12">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 flex flex-col md:flex-row gap-6 justify-between items-start">
+    <div><p class="font-display font-bold text-white text-2xl">greenshare</p><p class="mt-2 max-w-sm">All the savings of solar, none of the panels.</p></div>
+    <a href="https://greenshare.io" class="btn px-6 py-3 rounded-full bg-primary-500 text-forest-900 font-semibold">Open the Greenshare platform</a>
+  </div>
+  <p class="max-w-7xl mx-auto px-5 lg:px-8 mt-10 pt-6 border-t border-white/10 text-sm">© 2026 Greenshare Energy. All rights reserved. <span class="opacity-70">· Website by <a href="https://vantagepc.co.za" class="underline hover:opacity-100">Vantage Point Consulting</a></span></p>
+</footer>
+
+<script>
+window.__t0 = Date.now();
+{
+  const nav = document.getElementById('nav');
+  const solid = ['bg-forest-800/95'];
+  const onScroll = () => { const s = window.scrollY > 40; nav.classList.toggle('scrolled', s); nav.classList.toggle('py-5', !s); nav.classList.toggle('py-3', s); solid.forEach(k => nav.classList.toggle(k, s)); };
+  addEventListener('scroll', onScroll, { passive:true }); onScroll();
+  const btn = document.getElementById('menuBtn'), menu = document.getElementById('mobileMenu');
+  btn.addEventListener('click', () => { const open = menu.classList.toggle('hidden') === false; btn.setAttribute('aria-expanded', open); solid.forEach(k => nav.classList.add(k)); });
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { menu.classList.add('hidden'); btn.setAttribute('aria-expanded', false); }));
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold:.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  document.querySelectorAll('[data-count]').forEach(el => {
+    const end = +el.dataset.count, dec = (el.dataset.count.split('.')[1] || '').length;
+    const run = new IntersectionObserver(([e]) => { if (!e.isIntersecting) return; run.disconnect(); const t0 = performance.now();
+      const step = t => { const p = Math.min(1, (t - t0) / 1600); el.textContent = (end * (1 - Math.pow(1 - p, 3))).toLocaleString('en-US', { minimumFractionDigits:dec, maximumFractionDigits:dec }); if (p < 1) requestAnimationFrame(step); };
+      requestAnimationFrame(step); }); run.observe(el); });
+  const form = document.getElementById('contactForm');
+  if (form) form.addEventListener('submit', e => {
+    e.preventDefault();
+    const f = new FormData(form), to = form.dataset.to;
+    if (f.get('website') || Date.now() - window.__t0 < 3000) return;  // honeypot + time check
+    const body = `Name: ${f.get('name')}\nEmail: ${f.get('email')}\nPhone: ${f.get('phone') || ''}\n\n${f.get('message')}`;
+    const href = `mailto:${to}?subject=${encodeURIComponent('Website enquiry from ' + f.get('name'))}&body=${encodeURIComponent(body)}`;
+    const note = document.getElementById('formNote');
+    note.innerHTML = `Thanks, ${String(f.get('name')).replace(/[<>&"]/g,'')}. Your email app should open with the message ready to send. If it doesn't, write to <a class="underline" href="${href}">${to}</a>.`;
+    note.classList.remove('hidden');
+    try { location.href = href; } catch (_) {}
+  });
+}
+</script>
+
+
+<button id="to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+<div id="chatbot-label" role="button" tabindex="0">Chat to us</div>
+<button id="chatbot-btn" aria-label="Chat with Greenshare Energy"><i class="fa-solid fa-comment-dots" id="chat-ico"></i></button>
+<div id="chatbot-window" role="dialog" aria-label="Chat">
+  <div id="chat-header"><div><p class="font-semibold"><span class="inline-block w-2 h-2 rounded-full bg-green-400 mr-2"></span>Greenshare Energy</p><p class="text-xs opacity-80">Instant answers about our services</p></div><button id="chat-close" aria-label="Close chat" class="w-9 h-9 grid place-items-center"><i class="fa-solid fa-xmark"></i></button></div>
+  <div id="chat-messages"><div class="chat-msg chat-bot">Hi! Ask me how Greenshare gets renewable energy to your existing meter, how billing works, or how to get started.</div></div>
+  <div id="chat-quick"><button class="chat-chip" data-q="How does it work?">How it works</button><button class="chat-chip" data-q="Do I need to install anything?">Installation</button><button class="chat-chip" data-q="How am I billed?">Billing</button><button class="chat-chip" data-q="How do I sign up?">Sign up</button></div>
+  <div id="chat-input-row"><input id="chat-input" type="text" placeholder="Type your question..." aria-label="Your question"><button id="chat-send" aria-label="Send"><i class="fa-solid fa-paper-plane"></i></button></div>
+</div>
+<script>
+{
+  // Parallax that also moves on phones (background-attachment:fixed does nothing on iOS/Android).
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const hero = document.querySelector('.hero-bg'), bands = [...document.querySelectorAll('.parallax-band')];
+  const px = () => {
+    if (still) return;
+    const y = scrollY, vh = innerHeight;
+    if (hero && y < vh * 1.5) hero.style.transform = `translate3d(0,${y * 0.35}px,0)`;
+    bands.forEach(b => { const r = b.parentElement.getBoundingClientRect(); if (r.bottom > 0 && r.top < vh) b.style.transform = `translate3d(0,${(r.top + r.height / 2 - vh / 2) * -0.25}px,0)`; });
+  };
+  addEventListener('scroll', () => requestAnimationFrame(px), { passive:true }); px();
+  const top = document.getElementById('to-top');
+  addEventListener('scroll', () => top.classList.toggle('show', scrollY > 600), { passive:true });
+  top.addEventListener('click', () => scrollTo({ top:0, behavior:'smooth' }));
+  // Chatbot: keyword knowledge base built only from the client's own published content.
+  const KB = [{"k": ["how", "work", "works", "grid", "deliver", "delivered"], "a": "Greenshare delivers renewable energy to your existing meter through the current grid. You pay a lower rate, with no installation."}, {"k": ["install", "installation", "panel", "panels", "roof", "inverter", "battery"], "a": "No installation needed. All the savings of solar, none of the panels."}, {"k": ["bill", "billing", "billed", "pay", "payment", "municipal", "invoice"], "a": "Your Greenshare charges are reconciled on your municipal bill."}, {"k": ["save", "saving", "savings", "cheaper", "rate", "price", "cost"], "a": "Greenshare supplies renewable energy at a lower rate than you pay today. Check what applies to you on the <a href=\"https://greenshare.io\">platform</a>."}, {"k": ["meter", "supply", "change", "connection"], "a": "You keep your existing meter and grid connection."}, {"k": ["sign", "signup", "register", "start", "join", "qualify", "eligible", "eligibility"], "a": "Get started and check your eligibility on the <a href=\"https://greenshare.io\">Greenshare platform</a>."}, {"k": ["renewable", "green", "clean", "solar", "wind"], "a": "Greenshare delivers renewable energy over the existing grid, so you can go green without capital outlay."}], FALLBACK = "Good question! You'll find the details and can check your eligibility on the <a href=\"https://greenshare.io\">Greenshare platform</a>.";
+  const win = document.getElementById('chatbot-window'), msgs = document.getElementById('chat-messages'), inp = document.getElementById('chat-input');
+  const toggle = open => { win.classList.toggle('open', open); document.body.classList.toggle('chat-open', open); document.getElementById('chatbot-label').style.display = open ? 'none' : ''; if (open) inp.focus(); };
+  document.getElementById('chatbot-btn').onclick = () => toggle(!win.classList.contains('open'));
+  document.getElementById('chatbot-label').onclick = () => toggle(true);
+  document.getElementById('chat-close').onclick = () => toggle(false);
+  const add = (who, text) => { const d = document.createElement('div'); d.className = 'chat-msg chat-' + who; if (who === 'user') d.textContent = text; else d.innerHTML = text; msgs.appendChild(d); msgs.scrollTop = msgs.scrollHeight; };
+  const answer = q => { const w = q.toLowerCase().split(/\W+/).filter(Boolean); let best = null, s = 0;
+    KB.forEach(k => { let n = 0; k.k.forEach(key => w.forEach(x => { if (x === key || (key.length > 3 && x.startsWith(key))) n += 2; })); if (n > s) { s = n; best = k; } });
+    return best ? best.a : FALLBACK; };
+  const send = q => { q = (q || inp.value).trim(); if (!q) return; add('user', q); inp.value = ''; setTimeout(() => add('bot', answer(q)), 500); };
+  document.getElementById('chat-send').onclick = () => send();
+  inp.addEventListener('keydown', e => { if (e.key === 'Enter') send(); });
+  document.querySelectorAll('.chat-chip').forEach(b => b.onclick = () => send(b.dataset.q));
+}
+</script>
+</body>
+</html>
